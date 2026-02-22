@@ -1,0 +1,5 @@
+{
+  "name": "Health Guard Mapping System",
+  "description": "A role-based health monitoring and emergency response system with real-time mapping for citizens, ASHA workers, and government officials.",
+  "requestFramePermissions": ["geolocation"]
+}
